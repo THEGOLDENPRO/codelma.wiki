@@ -7,27 +7,27 @@ The quiz-IDs are incrementing numbers starting at 1. The IDs are counted for eac
 ## JSON-format
 Each quiz file has a JSON-file representing it.  
 Here you see each field listed and what it means.  
-* `creator`: **required** The author of the quiz.
-* `id`: **required** The quiz-ID. Should be the same as the file name.
-* `omit_code`: **required** True if no code is required for the question.
-* `type`: **required** The type of the question. It can be one of the following:
+* `creator`: ***required*** The author of the quiz.
+* `id`: ***required*** The quiz-ID. Should be the same as the file name.
+* `omit_code`: ***optional*** *defaults to `false`* True if no code is required for the question.
+* `type`: ***required*** The type of the question. It can be one of the following:
   * `multipleChoice`: A question with multiple options to answer with.
   * `trueFalse`: A question that can be answered with true or false.
   * `fillInTheBlank`: A question that can be answered with a string (usually a request to fill in a blank).
-* `question`: **required** The question to answer.
-* `options`: **required for `multipleChoice`** A list of options to answer with.
+* `question`: ***required*** The question to answer.
+* `options`: ***required for `multipleChoice`*** A list of options to answer with.
 * `answer`: ***required*** For:
   * `multipleChoice`:  the index of the correct option in the `options`-list
   * `trueFalse`: a boolean that is the correct answer to the question
   * `fillInTheBlank`: a string that is the correct answer to the question
-* `difficulty`: ***optional*** A number from 1 to 5, stating how difficult a quiz is to solve. 
+* `difficulty`: ***optional*** *defaults to `null`* A number from 1 to 5, stating how difficult a quiz is to solve. 
   The quiz is ok to answer for:  
   * ``1``: people that just started learning python.
   * ``2``: people that have a few weeks of python experience (4 to 7 weeks).
   * ``3``: every average Python developer.
   * ``4``: more advanced Python users.
   * ``5``: veteran Python hunters.
-* `tags`: ***optional*** A list of all tags that apply to the quiz.
+* `tags`: ***optional***  *defaults to `[]`* A list of all tags that apply to the quiz.
 Tags defining the features used in a quizes code:
   * `list`: The quiz uses list functions (eg. `map`, `zip`, `reverse` (on a list), `len` (on a list), `insert`, `pop`, etc.) or contains iteration over or modification of a list.
   * `str`: The quiz uses string functions (eg. `isalpha`, `replace`, `reverse` (on a string), `len` (on a string))
