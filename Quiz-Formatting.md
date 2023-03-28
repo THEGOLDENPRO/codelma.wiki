@@ -11,7 +11,7 @@ The quiz-IDs are incrementing numbers starting at 1. The IDs are counted for eac
 
 ## JSON-format
 
-Each quiz file has a JSON-file representing it.  
+Each quiz file has a JSON-file representing it named `[ID].json`.  
 Here you see each field listed and what it means.
 
 * `creator`: ***required*** The author of the quiz.
@@ -50,3 +50,7 @@ Tags defining what is the topic of the quiz (This needs to be optimized; 'is abo
   * `nameing`: The quiz is about naming specific things.
   * `syntax`: The quiz is about the correct syntax of a specific python feature.
   * `scope`: The quiz is about the scoping of variables.
+
+## Python-Code
+
+If `omit_code` is `false` or left out, the bot tries to grap python code from a file named `[ID].py`. That code will be displayed by the bot when getting a quiz.
