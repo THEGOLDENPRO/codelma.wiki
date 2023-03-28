@@ -11,15 +11,15 @@ Here you see each field listed and what it means.
 * `id`: ***required*** The quiz-ID. Should be the same as the file name.
 * `omit_code`: ***optional*** *defaults to `false`* True if no code is required for the question.
 * `type`: ***required*** The type of the question. It can be one of the following:
-  * `multipleChoice`: A question with multiple options to answer with.
-  * `trueFalse`: A question that can be answered with true or false.
-  * `fillInTheBlank`: A question that can be answered with a string (usually a request to fill in a blank).
+  * `multiple_choice`: A question with multiple options to answer with.
+  * `true_false`: A question that can be answered with true or false.
+  * `text`: A question that can be answered with a string (usually a request to fill in a blank).
 * `question`: ***required*** The question to answer.
 * `options`: ***required for `multipleChoice`*** A list of options to answer with.
 * `answer`: ***required*** For:
-  * `multipleChoice`:  the index of the correct option in the `options`-list
-  * `trueFalse`: a boolean that is the correct answer to the question
-  * `fillInTheBlank`: a string that is the correct answer to the question
+  * `multiple_choice`:  the index of the correct option in the `options`-list
+  * `true_false`: a boolean that is the correct answer to the question
+  * `text`: a string that is the correct answer to the question
 * `difficulty`: ***optional*** *defaults to `null`* A number from 1 to 5, stating how difficult a quiz is to solve. 
   The quiz is ok to answer for:  
   * ``1``: people that just started learning python.
