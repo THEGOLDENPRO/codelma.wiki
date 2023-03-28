@@ -1,12 +1,19 @@
 # Quiz Formatting
+
 ## File placing
+
 All quizzes are placed at /quizzes in a folder named after the author.
 For each quiz, you should provide a JSON-file named after the ID of the quiz.
+
 ## Quiz-IDs
+
 The quiz-IDs are incrementing numbers starting at 1. The IDs are counted for each author seperately.
+
 ## JSON-format
+
 Each quiz file has a JSON-file representing it.  
-Here you see each field listed and what it means.  
+Here you see each field listed and what it means.
+
 * `creator`: ***required*** The author of the quiz.
 * `id`: ***required*** The quiz-ID. Should be the same as the file name.
 * `omit_code`: ***optional*** *defaults to `false`* True if no code is required for the question.
@@ -20,7 +27,7 @@ Here you see each field listed and what it means.
   * `multiple_choice`:  the index of the correct option in the `options`-list
   * `true_false`: a boolean that is the correct answer to the question
   * `text`: a string that is the correct answer to the question
-* `difficulty`: ***optional*** *defaults to `null`* A number from 1 to 5, stating how difficult a quiz is to solve. 
+* `difficulty`: ***optional*** *defaults to `null`* A number from 1 to 5, stating how difficult a quiz is to solve.
   The quiz is ok to answer for:  
   * ``1``: people that just started learning python.
   * ``2``: people that have a few weeks of python experience (4 to 7 weeks).
