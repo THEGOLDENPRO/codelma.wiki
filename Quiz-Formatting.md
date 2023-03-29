@@ -14,8 +14,6 @@ The quiz-IDs are incrementing numbers starting at 1. The IDs are counted for eac
 Each quiz file has a JSON-file representing it named `[ID].json`.  
 Here you see each field listed and what it means.
 
-* `creator`: ***required*** The author of the quiz.
-* `id`: ***required*** The quiz-ID. Should be the same as the file name.
 * `omit_code`: ***optional*** *defaults to `false`* True if no code is required for the question.
 * `type`: ***required*** The type of the question. It can be one of the following:
   * `multiple_choice`: A question with multiple options to answer with.
@@ -23,7 +21,7 @@ Here you see each field listed and what it means.
   * `text`: A question that can be answered with a string (usually a request to fill in a blank).
 * `question`: ***required*** The question to answer.
 * `options`: ***required for `multipleChoice`*** A list of options to answer with.
-* `answer`: ***required*** For:
+* `answer`: ***required***
   * `multiple_choice`:  the index of the correct option in the `options`-list
   * `true_false`: a boolean that is the correct answer to the question
   * `text`: a string that is the correct answer to the question
